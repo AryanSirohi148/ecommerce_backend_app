@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ecommerce
+      auto-index-creation: true
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
